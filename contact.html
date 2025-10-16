@@ -3,7 +3,7 @@
 
     <head>
         <meta charset="utf-8">
-        <title>CaterServ - Catering Services Website Template</title>
+        <title>Mr.India Bharat - Restaurant and Fast Food </title>
         <meta content="width=device-width, initial-scale=1.0" name="viewport">
         <meta content="" name="keywords">
         <meta content="" name="description">
@@ -45,7 +45,7 @@
                     <a href="index.html" class="navbar-brand" style="display: flex; align-items: center;">
 						<img src="img/logo.png" alt="Mr. India Bharat Logo" style="height: 100px; margin-right: 15px;">
 						<div>
-							<h1 style="color: blue; font-weight: 900; margin-bottom: 0;">Mr.India Bharat</h1>
+							<h1 class= "text-blue" style="color: blue; font-weight: 900; margin-bottom: 0;">Mr.India Bharat</h1>
 							<h2 style="color: black; font-size: 20px; margin-top: 0px; font-weight: normal;">Restaurant and Fast Food</h2>
 						</div>
 					</a>
@@ -61,7 +61,7 @@
                             <a href="contact.html" class="nav-item nav-link active">Contact</a>
                         </div>
                         <button class="btn-search btn btn-primary btn-md-square me-4 rounded-circle d-none d-lg-inline-flex" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="fas fa-search"></i></button>
-                        <a href="" class="btn btn-primary py-2 px-4 d-none d-xl-inline-block rounded-pill">Book Now</a>
+                 
                     </div>
                 </nav>
             </div>
@@ -90,34 +90,85 @@
 
 
         <!-- Hero Start -->
-        <div class="container-fluid bg-light py-6 my-6 mt-0">
+        <div class="container-fluid bg-dark py-6 my-6 mt-0">
             <div class="container text-center animated bounceInDown">
                 <h1 class="display-1 mb-4">Contact</h1>
                 <ol class="breadcrumb justify-content-center mb-0 animated bounceInDown">
-                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item"><a class= "text-light" href="#">Home</a></li>
                   
-                    <li class="breadcrumb-item text-dark" aria-current="page">Contact</li>
+                    <li class="breadcrumb-item text-primary" aria-current="page">Contact</li>
                 </ol>
             </div>
         </div>
         <!-- Hero End -->
 
 
+        <!-- tiffin inquiry start -->		
+<div class="container-fluid contact py-6 wow bounceInUp" data-wow-delay="0.1s">
+    <div class="container">
+        <div class="p-5 bg-dark rounded contact-form">
+            <div class="row g-4">
+                
+                <div class="col-12 col-lg-8 mx-auto">
+                    
+                    <small class="d-inline-block fw-bold text-light text-uppercase bg-dark border border-primary rounded-pill px-4 py-1 mb-3">Tiffin Service</small>
+                    <h1 class="display-5 mb-0">Monthly Mess for Students</h1>
+                    
+                    <p class="mb-4 mt-3">We offer convenient monthly mess and tiffin services with the following options:</p>
+                    
+                    <ul class="list-unstyled fw-bold text-dark mb-4">
+                        <li class="text-primary"><i class="fas fa-check-circle text-primary me-2"></i> Breakfast + Lunch + Dinner: ₹3900/- per month</li>
+                        <li class="text-primary"><i class="fas fa-check-circle text-primary me-2"></i> Lunch + Dinner: ₹3500/- per month</li>
+                        <li class="text-primary"><i class="fas fa-check-circle text-primary me-2"></i> Lunch/Dinner Only: ₹1800/- per month</li>
+                    </ul>
+
+                    <p class="mb-4 fst-italic">Mess Thali Includes: 5 Butter Chapati, 1 Dal, 1 Veg Sabji, 1 Rice, and Salad.</p>
+
+                    <form name="tiffin-inquiry" method="POST" data-netlify="true">
+                        
+                        <input type="hidden" name="form-name" value="tiffin-inquiry">
+
+                        <input type="text" class="w-100 form-control p-3 mb-4 border-primary bg-dark" placeholder="Your Name *" name="name" required>
+                        <input type="email" class="w-100 form-control p-3 mb-4 border-primary bg-dark" placeholder="Your Email *" name="email" required>
+                        <input type="tel" class="w-100 form-control p-3 mb-4 border-primary bg-dark" placeholder="Your Phone Number *" name="phone" required>
+
+                        <label class="d-block fw-bold text-dark mb-2 mt-4">Select Monthly Service:</label>
+                        <select class="w-100 form-control p-3 mb-4 border-primary bg-dark" name="service-plan" required>
+                            <option value="" disabled selected>Choose a plan...*</option>
+                            <option value="Breakfast+Lunch+Dinner-3900">Breakfast + Lunch + Dinner (₹3900)</option>
+                            <option value="Lunch+Dinner-3500">Lunch + Dinner (₹3500)</option>
+                            <option value="Lunch-1800">Lunch Only (₹1800)</option>
+							<option value="Dinner-1800">Dinner Only (₹1800)</option>
+                        </select>
+                        
+                        <textarea class="w-100 form-control mb-4 p-3 border-primary bg-dark" rows="3" cols="10" placeholder="Your Address/Hostel and any other notes" name="notes"></textarea>
+                        
+                        <button class="w-100 btn btn-primary form-control p-3 border-primary bg-primary rounded-pill" type="submit">Send Inquiry</button>
+                    </form>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+		<!-- tiffin inquiry end -->
+
+
         <!-- Contact Start -->
         <div class="container-fluid contact py-6 wow bounceInUp" data-wow-delay="0.1s">
             <div class="container">
-                <div class="p-5 bg-light rounded contact-form">
+                <div class="p-5 bg-dark rounded contact-form">
                     <div class="row g-4">
                         <div class="col-12">
-                            <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Get in touch</small>
+                            <small class="d-inline-block fw-bold text-primary text-uppercase bg-dark border border-primary rounded-pill px-4 py-1 mb-3">Get in touch</small>
                             <h1 class="display-5 mb-0">Contact Us For Any Queries!</h1>
                         </div>
                         <div class="col-md-6 col-lg-7">
                             <p class="mb-4">Have a question about our menu, want to inquire about our hours, or just want to share your feedback from your last visit? We'd love to hear from you! Fill out the form below, and our team will get back to you as quickly as possible.</p>
-                            <form>
-                                <input type="text" class="w-100 form-control p-3 mb-4 border-primary bg-light" placeholder="Your Name">
-                                <input type="email" class="w-100 form-control p-3 mb-4 border-primary bg-light" placeholder="Enter Your Email">
-                                <textarea class="w-100 form-control mb-4 p-3 border-primary bg-light" rows="4" cols="10" placeholder="Your Message"></textarea>
+                            <form name="contact" method="POST" data-netlify="true">
+                                <input type="text" class="w-100 form-control p-3 mb-4 border-primary bg-dark" placeholder="Your Name" name="name">
+                                <input type="email" class="w-100 form-control p-3 mb-4 border-primary bg-dark" placeholder="Enter Your Email" name="email">
+                                <textarea class="w-100 form-control mb-4 p-3 border-primary bg-dark" rows="4" cols="10" placeholder="Your Message" name="message"></textarea>
                                 <button class="w-100 btn btn-primary form-control p-3 border-primary bg-primary rounded-pill" type="submit">Submit Now</button>
                             </form>
                         </div>
@@ -134,8 +185,8 @@
                                     <i class="fas fa-envelope fa-2x text-primary me-4"></i>
                                     <div class="">
                                         <h4>Mail Us</h4>
-                                        <p class="mb-2">info@example.com</p>
-                                        <p class="mb-0">support@example.com</p>
+                                        <p class="mb-2">info@mrindiabharat.com</p>
+                                        <p class="mb-0">mrindiabharat.official@gmail.com</p>
                                     </div>
                                 </div>
                                 <div class="d-inline-flex w-100 border border-primary p-4 rounded">
@@ -143,7 +194,7 @@
                                     <div class="">
                                         <h4>Telephone</h4>
                                         <p class="mb-2">(+091) 911 6657 112 (Whatsapp)</p>
-                                        <p class="mb-0">(+091) 9166 997 112 (Mobile no.)</p>
+                                        <p class="mb-2">(+091) 9166 997 112 (Mobile no.)</p>
 										<p class="mb-0">(+091) 9828 934 589</p>
                                     </div>
                                 </div>
@@ -156,17 +207,20 @@
         <!-- Contact End -->
 
 
+
+
+
         <!-- Footer Start -->
-        <div class="container-fluid footer py-6 my-6 mb-0 bg-light wow bounceInUp" data-wow-delay="0.1s">
+        <div class="container-fluid footer py-6 my-6 mb-0 bg-lightdark wow bounceInUp" data-wow-delay="0.1s">
             <div class="container">
                 <div class="row">
                     <div class="col-lg-3 col-md-6">
                         <div class="footer-item">
-                            <h1 class="text-primary">Mr.India<span class="text-dark"> Bharat</span></h1>
+                            <h1 class="text-blue">Mr.India Bharat</h1>
                             <p class="lh-lg mb-4">Passionate about food, we serve authentic Indian flavors using only the freshest, locally sourced ingredients.</p>
                             <div class="footer-icon d-flex">
-                                <a class="btn btn-primary btn-sm-square me-2 rounded-circle" href=""><i class="fab fa-facebook-f"></i></a>
-                                <a class="btn btn-primary btn-sm-square me-2 rounded-circle" href=""><i class="fab fa-twitter"></i></a>
+                                <a href="" class="btn btn-primary btn-sm-square me-2 rounded-circle" ><i class="fab fa-facebook-f"></i></a>
+                                <a href="" class="btn btn-primary btn-sm-square me-2 rounded-circle" ><i class="fab fa-twitter"></i></a>
                                 <a href="#" class="btn btn-primary btn-sm-square me-2 rounded-circle"><i class="fab fa-instagram"></i></a>
                                 <a href="#" class="btn btn-primary btn-sm-square rounded-circle"><i class="fab fa-linkedin-in"></i></a>
                             </div>
@@ -189,7 +243,7 @@
                             <div class="d-flex flex-column align-items-start">
                                 <p><i class="fa fa-map-marker-alt text-primary me-2"></i> Near Gate No.3, Ganga Prabhu Hostel, NIMS University Jaipur</p>
                                 <p><i class="fa fa-phone-alt text-primary me-2"></i> (+091) 911 6657 112</p>
-                                <p><i class="fas fa-envelope text-primary me-2"></i> info@example.com</p>
+                                <p><i class="fas fa-envelope text-primary me-2"></i> info@mrindiabharat.com</p>
                                 <p><i class="fa fa-clock text-primary me-2"></i> Daily 9:00 A.M. to 11:00 PM Service</p>
                             </div>
                         </div>
@@ -199,22 +253,22 @@
                             <h4 class="mb-4">Social Gallery</h4>
                             <div class="row g-2">
                                 <div class="col-4">
-                                     <img src="img/menu-01.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
+                                     <img src="img/event1.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
                                 </div>
                                 <div class="col-4">
-                                     <img src="img/menu-02.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
+                                     <img src="img/event2.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
                                 </div>
                                 <div class="col-4">
-                                     <img src="img/menu-03.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
+                                     <img src="img/event3.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
                                 </div>
                                 <div class="col-4">
-                                     <img src="img/menu-04.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
+                                     <img src="img/event4.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
                                 </div>
                                 <div class="col-4">
-                                     <img src="img/menu-05.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
+                                     <img src="img/event9.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
                                 </div>
                                 <div class="col-4">
-                                     <img src="img/menu-06.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
+                                     <img src="img/event11.jpg" class="img-fluid rounded-circle border border-primary p-2" alt="">
                                 </div>
                             </div>
                         </div>
@@ -226,11 +280,11 @@
 
 
         <!-- Copyright Start -->
-        <div class="container-fluid copyright bg-dark py-4">
+        <div class="container-fluid copyright bg-lightdark1 py-4">
             <div class="container">
                 <div class="row">
                     <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        <span class="text-light"><a href="#"><i class="fas fa-copyright text-light me-2"></i>Mr.IndiaBharat</a>, All right reserved.</span>
+                        <span class="text-light"><a href="document.pdf"><i class="fas fa-copyright text-light me-2"></i>Mr.IndiaBharat</a>, All right reserved.</span>
                     </div>
                     <div class="col-md-6 my-auto text-center text-md-end text-white">
                        
